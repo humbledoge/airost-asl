@@ -1,0 +1,37 @@
+# Local Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Large datasets and personal recordings
+asl_alphabet_train/
+asl_alphabet_test/
+mendeley_train/
+Images of American Sign Language*
+webcam_train/
+webcam_test/
+sequence_videos/
+sequence_test_videos/
+sequence_landmarks/
+sequence_test_landmarks/
+*.avi
+*.mp4
+*.npz
+*.csv
+
+# Local backups
+baseline_backup*/
+review_*/
+*backup*
+* copy.py
+
+# Keep only the models currently needed
+*.pt
+!asl_static_u_updated_600_model.pt
+!asl_sequence_pilot.pt
