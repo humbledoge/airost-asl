@@ -35,3 +35,10 @@ review_*/
 *.pt
 !asl_static_u_updated_600_model.pt
 !asl_sequence_pilot.pt
+motion_videos/
+motion_landmarks/
+gesture_videos/
+gesture_landmarks/
+!asl_motion_model.pt
+!asl_word_model.pt
+!asl_gesture_model.pt

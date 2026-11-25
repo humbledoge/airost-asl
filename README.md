@@ -116,10 +116,25 @@ CSV datasets, including:
 
 ## Limitations and planned work
 
-- The original letter model classifies individual frames.
-- Its J/Z outputs do not establish recognition of the actual motion.
-- The sequence model is an early experiment with five training words.
+- The original letter model classifies individual frames; J/Z are handled by a separate motion model (live_combined.py).
+- The sequence model is an early experiment with a few training words.
 - Recognition of unfamiliar words and other signers is not established.
-- ASL digits and common whole-word signs are planned, not implemented.
+- Digits are handled by a separate gesture model (live_gesture.py).
 
 Keep the working static model and word builder as the baseline.
+
+## Quick start
+Run `python .\menu.py` and choose a feature. The menu shows the command to run.
+
+## Programs
+- menu.py: start here. Choose a feature and it shows the command to run
+- live_combined.py: still letters A-Z, press R then Space for J/Z motion
+- live_words_jz.py: word builder with J/Z (R to start, R to stop)
+- live_word_test.py: whole words (CAT, DOG, BOOK)
+- live_gesture.py: digits 0-10
+
+## Limits
+- All recordings are from one signer, one hand and one camera setup.
+- The word model only recognises the words it was trained on.
+- Digits are the signer's own versions of the gestures.
+- Held-out test sets are small, so accuracy figures are indicative only.
